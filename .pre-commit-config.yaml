@@ -8,7 +8,7 @@ repos:
   hooks:
     - id: codesorter
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # v0.17.6
+  rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -20,7 +20,7 @@ repos:
   hooks:
     - id: auto-walrus
 - repo: https://github.com/pre-commit/mirrors-clang-format
-  rev: ce4bd7270237e95464b37d808b942f02785192c4  # v23.1.5
+  rev: 83fd2c08b5d8d02b304bb024983c775927ca13b3  # v23.1.8
   hooks:
     - id: clang-format
       exclude: ^(ports/doom/|tests/golden/|user/static/)
